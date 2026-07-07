@@ -1,0 +1,143 @@
+body {
+  background-color: cadetblue;
+  margin: 0;
+}
+
+#menu {
+  background-color: cornflowerblue;
+  width: 300px;
+  height: 1500px;
+  text-align: center;
+  box-shadow: 5px 0px 5px rgba(0, 0, 0, 0.463);
+  float: left;
+  margin-top: -27px;
+}
+
+.logo {
+  width: 150px;
+  margin-top: 70px;
+  border-radius: 50%;
+  border: 6px double #000;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.463);
+}
+
+h1,
+h2 {
+  font-size: 1.6rem;
+  color: #fff;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.463);
+}
+
+.links1 {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.5rem;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0;
+  transition: all 0.5s ease;
+  text-shadow: 5px 5px 5px rgba(0, 0, 0, 0.463);
+}
+
+.links1:hover {
+  background-color: #fff;
+  color: #000;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+#info01 {
+  background-color: #fff;
+  margin: 1rem 1rem 0.5rem 21rem;
+  padding: 1rem;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.463);
+}
+
+#info02 {
+  background-color: #fff;
+  margin: 1rem 1rem 0.5rem 1rem;
+  padding: 1rem;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.463);
+  width: 300px;
+  height: 200px;
+}
+
+#info03 {
+  background-color: #fff;
+  margin: 1rem 1rem 0.5rem 1rem;
+  padding: 1rem;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.463);
+  width: 300px;
+  
+}
+
+#info04 {
+  background-color: #fff;
+  margin: 1rem 1rem 0.5rem 1rem;
+  padding: 1rem;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.463);
+  width: 300px;
+  height: 200px;
+}
+
+#info05 {
+  background-color: #fff;
+  margin: 1rem 1rem 0.5rem 1rem;
+  padding: 1rem;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.463);
+  width: 300px;
+  height: 200px;
+}
+
+#info06 {
+  background-color: #fff;
+  margin: 1rem 1rem 0.5rem 1rem;
+  padding: 1rem;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.463);
+  width: 300px;
+  height: 200px;
+}
+
+#info07 {
+  background-color: #fff;
+  margin: 1rem 1rem 0.5rem 1rem;
+  padding: 1rem;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.463);
+  width: 300px;
+  height: 200px;
+}
+
+#info08 {
+  background-color: #fff;
+  margin: 1rem 1rem 0.5rem 1rem;
+  padding: 1rem;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.463);
+  width: 300px;
+  height: 200px;
+}
+
+#conteudo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+footer {
+  background-color: rgb(53, 94, 95);
+  color: #fff;
+  font-size: 1.5rem;
+  font-family:sans-serif;
+  text-align: center;
+  padding: 0.5rem;
+  clear: both;
+}
